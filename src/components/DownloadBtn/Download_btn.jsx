@@ -25,7 +25,7 @@ const Downloadbtn = () => {
       <div class="square"></div>
     </span>
     <p class="title">Download CV</p>
-    <p class="title"><a href='c:\Users\Harsh\Downloads\Harsh_Mathur_Resume_ATS.pdf' download='Resume'>open</a></p>
+    <p class="title"><a href='https://drive.google.com/file/d/1R0YSvIwr9UTb4_X9aNDnqyOALoHeNUL5/view?usp=drive_link' download='Resume'>open</a></p>
   </label>
 </div>
 
